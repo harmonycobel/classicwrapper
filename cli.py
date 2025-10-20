@@ -25,6 +25,7 @@ except ImportError:
 
 from claude_assistant_advanced import AdvancedClaudeAssistant
 from config import ConfigManager, AssistantProfile
+from tos_manager import TermsOfServiceManager
 
 
 class EnhancedCLI:
@@ -544,6 +545,12 @@ class EnhancedCLI:
 
 def main():
     """Entry point"""
+    # Check Terms of Service acceptance first
+    tos_manager = TermsOfServiceManager()
+    if not tos_manager.require_acceptance():
+        print("\n❌ Terms of Service must be accepted to use this software.")
+        sys.exit(1)
+
     parser = argparse.ArgumentParser(description="Advanced Claude AI Assistant")
     parser.add_argument("--profile", "-p", help="Profile to use")
     parser.add_argument("--no-color", action="store_true", help="Disable colored output")

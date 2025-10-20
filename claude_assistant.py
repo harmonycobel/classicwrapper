@@ -9,6 +9,7 @@ import os
 import sys
 from datetime import datetime
 from typing import List, Dict
+from tos_manager import TermsOfServiceManager
 
 
 class ClaudeAssistant:
@@ -163,6 +164,12 @@ def print_welcome():
 
 def main():
     """Main interactive loop"""
+    # Check Terms of Service acceptance first
+    tos_manager = TermsOfServiceManager()
+    if not tos_manager.require_acceptance():
+        print("\n❌ Terms of Service must be accepted to use this software.")
+        sys.exit(1)
+
     try:
         assistant = ClaudeAssistant()
     except ValueError as e:

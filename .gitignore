@@ -1,6 +1,9 @@
 # Environment variables
 .env
 
+# Terms of Service acceptance
+.tos_acceptance
+
 # Python
 __pycache__/
 *.py[cod]

@@ -2,6 +2,18 @@
 
 Get up and running with Claude Assistant in under 2 minutes!
 
+## ⚠️ IMPORTANT: Terms of Service
+
+**Before starting, you MUST:**
+1. Read the complete Terms of Service ([TERMS_OF_SERVICE.md](TERMS_OF_SERVICE.md))
+2. Accept the terms on first run
+3. Understand you are responsible for ALL API costs
+4. Be 18+ years old or age of majority
+
+The software will automatically show the ToS on first run and require acceptance.
+
+---
+
 ## Step 1: Install Dependencies
 
 ```bash
@@ -30,11 +42,30 @@ nano .env  # or use your favorite editor
 
 Get your API key from: https://console.anthropic.com/settings/keys
 
-## Step 3: Choose Your Version
+## Step 3: Accept Terms of Service
+
+On first run, you'll see:
+```
+╔════════════════════════════════════════════════════════════════╗
+║       FIRST TIME SETUP - TERMS OF SERVICE REQUIRED             ║
+╚════════════════════════════════════════════════════════════════╝
+
+[Terms of Service Summary Displayed]
+[Complete Terms of Service Displayed]
+
+Have you read and do you accept the complete Terms of Service?
+Type 'accept' or 'yes' to accept, or 'no' to decline:
+Your response: accept
+
+✅ Terms of Service accepted. Thank you!
+```
+
+## Step 4: Choose Your Version
 
 ### Simple Version - Perfect for Beginners
 
 ```bash
+# First run shows ToS
 python claude_assistant.py
 ```
 

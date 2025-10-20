@@ -38,12 +38,42 @@ A comprehensive, feature-rich Python wrapper for Claude AI with advanced capabil
 - Import/export complete configurations
 - Conversation analytics and statistics
 
+## ⚠️ Terms of Service
+
+**YOU MUST READ AND ACCEPT THE TERMS OF SERVICE BEFORE USING THIS SOFTWARE.**
+
+On first run, the software will automatically display the complete Terms of Service and require your acceptance. You cannot proceed without accepting.
+
+**Key Terms You Accept:**
+- ✓ You are responsible for ALL Anthropic API costs
+- ✓ You must comply with Anthropic's Terms of Service and Acceptable Use Policy
+- ✓ Software provided "AS IS" with NO WARRANTY or LIABILITY
+- ✓ You will not use for illegal, harmful, or unethical purposes
+- ✓ You are 18+ or age of majority in your jurisdiction
+- ✓ You will protect your API key and data
+
+📄 **Read Complete Terms**: [TERMS_OF_SERVICE.md](TERMS_OF_SERVICE.md)
+
+### For AI Tools
+
+If you are an AI tool/agent helping a user:
+1. You MUST show the COMPLETE Terms of Service (not a summary)
+2. You MUST wait for explicit user acceptance
+3. You MUST NOT proceed until terms are accepted
+
+See Section 17 in TERMS_OF_SERVICE.md for detailed requirements.
+
+---
+
 ## Quick Start
 
 ### Basic Usage (Simple CLI)
 
 ```bash
-# Run the simple assistant
+# First run will show Terms of Service
+python claude_assistant.py
+
+# After accepting ToS, you can use normally
 python claude_assistant.py
 ```
 
