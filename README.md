@@ -1,15 +1,34 @@
 # Classic Claude AI Personal Assistant Wrapper
 
-A clean, simple, and elegant Python wrapper for creating a personal assistant powered by Claude AI. This classic implementation provides an interactive command-line interface for natural conversations with Claude.
+A comprehensive, feature-rich Python wrapper for creating a personal assistant powered by Claude AI. Available in both simple and advanced modes with full support for vision, tools, conversation management, and much more.
 
-## Features
+> 📚 **New to the wrapper?** Start with the simple version below
+> 🚀 **Want advanced features?** See [ADVANCED_README.md](ADVANCED_README.md) for the full-featured version
 
+## Two Versions Available
+
+### 1. Simple Version (claude_assistant.py)
+Basic, easy-to-understand implementation:
 - Interactive chat interface with streaming responses
 - Conversation history management
 - Save conversations to files
 - Simple command system
 - Clean, readable code
-- Easy to customize and extend
+- Perfect for learning and simple use cases
+
+### 2. Advanced Version (cli.py + claude_assistant_advanced.py)
+Full-featured implementation with:
+- **Vision capabilities** - Analyze images with Claude
+- **Multiple conversation sessions** - Manage different topics
+- **Custom tools/functions** - Extend Claude with your own tools
+- **Profile system** - Pre-configured assistants (coder, writer, teacher, etc.)
+- **Prompt templates** - Reusable prompts with variables
+- **Export formats** - JSON, Markdown, HTML, plain text
+- **Token tracking** - Monitor usage and costs
+- **Colored CLI** - Beautiful terminal interface
+- **Configuration management** - Persistent settings
+
+👉 **See [ADVANCED_README.md](ADVANCED_README.md) for complete documentation**
 
 ## Prerequisites
 
@@ -42,14 +61,23 @@ cp .env.example .env
 # Edit .env and add your API key
 ```
 
-## Usage
+## Quick Start
 
-### Interactive Mode
-
-Run the assistant in interactive mode:
+### Simple Version
 
 ```bash
+# Run the simple assistant
 python claude_assistant.py
+```
+
+### Advanced Version
+
+```bash
+# Run the advanced CLI
+python cli.py
+
+# Run with a specific profile (coder, creative, teacher, etc.)
+python cli.py --profile coder
 ```
 
 You'll see a welcome screen and can start chatting immediately.
@@ -151,15 +179,85 @@ classicwrapper/
 - The `.gitignore` file is configured to exclude `.env` files
 - Keep your API key secure and don't share it publicly
 
+## What's Included
+
+**Core Files:**
+- `claude_assistant.py` - Simple CLI implementation
+- `claude_assistant_advanced.py` - Advanced assistant with all features
+- `cli.py` - Enhanced CLI with colors and rich commands
+- `config.py` - Configuration and profile management
+- `example_usage.py` - Basic usage examples
+- `examples_advanced.py` - Advanced feature demonstrations
+
+**Documentation:**
+- `README.md` - This file (getting started guide)
+- `ADVANCED_README.md` - Complete guide to advanced features
+
+**Configuration:**
+- `.env.example` - Environment variable template
+- `.claude/` - Auto-created config directory with profiles and templates
+
+## Advanced Features Highlights
+
+### Vision
+```python
+assistant.analyze_image("photo.jpg", "What's in this image?")
+```
+
+### Multiple Sessions
+```python
+assistant.new_session("work_project")
+assistant.new_session("personal")
+assistant.switch_session("work_project")
+```
+
+### Custom Tools
+```python
+assistant.add_tool("calculator", description, schema, handler)
+# Claude can now use your custom tools!
+```
+
+### Profiles
+```bash
+/profile coder     # Switch to coding assistant
+/profile creative  # Switch to creative writing assistant
+/profile teacher   # Switch to teaching assistant
+```
+
+### Templates
+```bash
+/template code_review code="your code here"
+/template brainstorm topic="mobile app ideas"
+```
+
+### Export
+```python
+assistant.export_conversation(format="markdown")
+assistant.export_conversation(format="html")
+assistant.export_conversation(format="json")
+```
+
+👉 **See [ADVANCED_README.md](ADVANCED_README.md) for complete documentation**
+
 ## Contributing
 
-Feel free to fork this repository and customize it for your needs. Some ideas for extensions:
+This wrapper is fully featured and includes:
+- ✅ Image/vision analysis
+- ✅ Multiple conversation sessions
+- ✅ Custom tools/function calling
+- ✅ Profile system with 7 built-in profiles
+- ✅ Prompt template library
+- ✅ Export in multiple formats (JSON, Markdown, HTML, text)
+- ✅ Token tracking and cost estimation
+- ✅ Configuration management
+- ✅ Colored CLI interface
 
-- Add support for file uploads and image analysis
-- Implement conversation management (multiple saved conversations)
-- Add voice input/output
-- Create a GUI interface
-- Add support for function calling/tools
+Feel free to extend further with:
+- Voice input/output integration
+- GUI interface
+- Additional export formats
+- More built-in tools
+- Integration with other services
 
 ## License
 
